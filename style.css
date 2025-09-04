@@ -1,0 +1,54 @@
+body {
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.5;
+  background-color: beige;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-top: 10px;
+  box-sizing: border-box;
+}
+
+.options {
+  margin: 10px 0;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+.result {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.result.ok {
+  color: green;
+}
+
+.result.no {
+  color: red;
+}
